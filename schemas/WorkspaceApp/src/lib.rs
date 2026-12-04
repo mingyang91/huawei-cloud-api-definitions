@@ -48,6 +48,8 @@ pub mod BatchRejoinDomain;
 pub mod BatchStartServer;
 #[cfg(feature = "BatchStopServer")]
 pub mod BatchStopServer;
+#[cfg(feature = "BatchUpdateSid")]
+pub mod BatchUpdateSid;
 #[cfg(feature = "BatchUpdateTsvi")]
 pub mod BatchUpdateTsvi;
 #[cfg(feature = "BatchUpgradeHdaVersion")]
@@ -66,6 +68,8 @@ pub mod CheckPublishApp;
 pub mod CheckQuota;
 #[cfg(feature = "CountImageSubJobs")]
 pub mod CountImageSubJobs;
+#[cfg(feature = "CountServerByHdaVersion")]
+pub mod CountServerByHdaVersion;
 #[cfg(feature = "CountSubJobs")]
 pub mod CountSubJobs;
 #[cfg(feature = "CreateAppGroup")]
@@ -138,6 +142,8 @@ pub mod DeleteWarehouseApp;
 pub mod DisassociateAppGroup;
 #[cfg(feature = "ExportAppConnection")]
 pub mod ExportAppConnection;
+#[cfg(feature = "ExportServerHdaDetails")]
+pub mod ExportServerHdaDetails;
 #[cfg(feature = "ExportSessions")]
 pub mod ExportSessions;
 #[cfg(feature = "ExportUserConnection")]
@@ -192,9 +198,3 @@ pub mod ListPolicyOfPolicyGroup;
 pub mod ListPolicyTemplate;
 #[cfg(feature = "ListProduct")]
 pub mod ListProduct;
-#[cfg(feature = "ListProjectConfigs")]
-pub mod ListProjectConfigs;
-#[cfg(feature = "ListPublishedApp")]
-pub mod ListPublishedApp;
-#[cfg(feature = "ListScheduleTasks")]
-pub mod ListScheduleTasks;

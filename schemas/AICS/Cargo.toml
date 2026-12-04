@@ -1,0 +1,95 @@
+[dependencies.chrono]
+features = ["serde"]
+version = "0"
+
+[dependencies.regress]
+version = "0"
+
+[dependencies.serde]
+features = ["derive"]
+version = "1"
+
+[dependencies.serde_json]
+version = "1"
+
+[dependencies.typify]
+version = "0"
+
+[features]
+AcceptScheduledEvent = []
+AttachNodeInterface = []
+AttachNodeVolume = []
+BatchCreateNodes = []
+BatchDeleteNodes = []
+BatchRebootNodes = []
+BatchReimageNodes = []
+BatchReinstallNodes = []
+BatchStartNodes = []
+BatchStopNodes = []
+BindNodePublicip = []
+CountHypernodesByTag = []
+CountNodesByTag = []
+CreateCluster = []
+CreateHyperGroup = []
+CreateHypernode = []
+CreateHypernodeTags = []
+CreateNodeTags = []
+DeleteCluster = []
+DeleteHyperGroup = []
+DeleteHypernode = []
+DeleteHypernodeMetadata = []
+DeleteHypernodeTags = []
+DeleteNodeMetadata = []
+DeleteNodeTags = []
+DetachNodeInterface = []
+DetachNodeVolume = []
+ListCapacityEvaluation = []
+ListClusterCapacityEvaluation = []
+ListClusterStatistics = []
+ListClusters = []
+ListFeatureConfigs = []
+ListHyperGroupCapacityEvaluation = []
+ListHyperGroups = []
+ListHypernodeTags = []
+ListHypernodeTypes = []
+ListHypernodes = []
+ListHypernodesByTag = []
+ListImageHypernodeTypeFamilies = []
+ListImageNodeTypes = []
+ListImages = []
+ListNodeHealth = []
+ListNodeTags = []
+ListNodeTypes = []
+ListNodes = []
+ListNodesByTag = []
+ListOperations = []
+ListProjectHypernodeTags = []
+ListProjectNodeTags = []
+ListScheduledEvents = []
+ListSoftware = []
+ShowCluster = []
+ShowHyperGroup = []
+ShowHypernode = []
+ShowHypernodeType = []
+ShowNode = []
+ShowNodeHealthSummary = []
+ShowNodeType = []
+ShowOperation = []
+UnbindNodePublicip = []
+UpdateCluster = []
+UpdateHypernodeMetadata = []
+UpdateNodeMetadata = []
+full = ["AcceptScheduledEvent", "AttachNodeInterface", "AttachNodeVolume", "BatchCreateNodes", "BatchDeleteNodes", "BatchRebootNodes", "BatchReimageNodes", "BatchReinstallNodes", "BatchStartNodes", "BatchStopNodes", "BindNodePublicip", "CountHypernodesByTag", "CountNodesByTag", "CreateCluster", "CreateHyperGroup", "CreateHypernode", "CreateHypernodeTags", "CreateNodeTags", "DeleteCluster", "DeleteHyperGroup", "DeleteHypernode", "DeleteHypernodeMetadata", "DeleteHypernodeTags", "DeleteNodeMetadata", "DeleteNodeTags", "DetachNodeInterface", "DetachNodeVolume", "ListCapacityEvaluation", "ListClusterCapacityEvaluation", "ListClusters", "ListClusterStatistics", "ListFeatureConfigs", "ListHyperGroupCapacityEvaluation", "ListHyperGroups", "ListHypernodes", "ListHypernodesByTag", "ListHypernodeTags", "ListHypernodeTypes", "ListImageHypernodeTypeFamilies", "ListImageNodeTypes", "ListImages", "ListNodeHealth", "ListNodes", "ListNodesByTag", "ListNodeTags", "ListNodeTypes", "ListOperations", "ListProjectHypernodeTags", "ListProjectNodeTags", "ListScheduledEvents", "ListSoftware", "ShowCluster", "ShowHyperGroup", "ShowHypernode", "ShowHypernodeType", "ShowNode", "ShowNodeHealthSummary", "ShowNodeType", "ShowOperation", "UnbindNodePublicip", "UpdateCluster", "UpdateHypernodeMetadata", "UpdateNodeMetadata"]
+
+[lib]
+name = "huawei_cloud_api_definitions_AICS"
+path = "src/lib.rs"
+
+[package]
+authors = ["mingyang91 <mingyang91@qq.com>"]
+description = "Huawei Cloud API definitions, generated from OpenAPI spec"
+edition = "2021"
+license = "MIT"
+name = "huawei-cloud-api-definitions-AICS"
+repository = "https://github.com/mingyang91/huawei-cloud-api-definitions"
+version = "CHANGE_ME"

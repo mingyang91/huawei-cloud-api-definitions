@@ -2,6 +2,8 @@
 pub mod ApplyConfiguration;
 #[cfg(feature = "ApplyConfigurationToInstances")]
 pub mod ApplyConfigurationToInstances;
+#[cfg(feature = "BatchDeleteEnlargeFailedNodes")]
+pub mod BatchDeleteEnlargeFailedNodes;
 #[cfg(feature = "BatchDeleteManualBackup")]
 pub mod BatchDeleteManualBackup;
 #[cfg(feature = "BatchTagAction")]
@@ -196,5 +198,3 @@ pub mod SetDisasterRecoverySettings;
 pub mod SetInstanceDataDump;
 #[cfg(feature = "SetRecyclePolicy")]
 pub mod SetRecyclePolicy;
-#[cfg(feature = "SetRedisPitrPolicy")]
-pub mod SetRedisPitrPolicy;
