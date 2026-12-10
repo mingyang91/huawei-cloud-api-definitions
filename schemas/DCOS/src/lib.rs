@@ -1,3 +1,5 @@
+#[cfg(feature = "ListAssetsRecords")]
+pub mod ListAssetsRecords;
 #[cfg(feature = "ListOrder")]
 pub mod ListOrder;
 #[cfg(feature = "SaveOrder")]

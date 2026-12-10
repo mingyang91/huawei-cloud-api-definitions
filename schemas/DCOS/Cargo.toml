@@ -16,6 +16,7 @@ version = "1"
 version = "0"
 
 [features]
+ListAssetsRecords = []
 ListOrder = []
 SaveOrder = []
 ShowOrder = []
@@ -24,7 +25,7 @@ ShowOrderInformation = []
 ShowPageAssetListResult = []
 UploadFile = []
 VerifyOrder = []
-full = ["ListOrder", "SaveOrder", "ShowOrder", "ShowOrderCatalogue", "ShowOrderInformation", "ShowPageAssetListResult", "UploadFile", "VerifyOrder"]
+full = ["ListAssetsRecords", "ListOrder", "SaveOrder", "ShowOrder", "ShowOrderCatalogue", "ShowOrderInformation", "ShowPageAssetListResult", "UploadFile", "VerifyOrder"]
 
 [lib]
 name = "huawei_cloud_api_definitions_DCOS"
