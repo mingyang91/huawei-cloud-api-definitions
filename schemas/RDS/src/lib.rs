@@ -34,6 +34,8 @@ pub mod BatchStopInstance;
 pub mod BatchTagAddAction;
 #[cfg(feature = "BatchTagDelAction")]
 pub mod BatchTagDelAction;
+#[cfg(feature = "BatchUpgradeInstances")]
+pub mod BatchUpgradeInstances;
 #[cfg(feature = "ChangeBackupConfig")]
 pub mod ChangeBackupConfig;
 #[cfg(feature = "ChangeFailoverMode")]
@@ -196,5 +198,3 @@ pub mod ListApiVersionNew;
 pub mod ListAuditlogs;
 #[cfg(feature = "ListAuthorizedDatabases")]
 pub mod ListAuthorizedDatabases;
-#[cfg(feature = "ListAuthorizedDbUsers")]
-pub mod ListAuthorizedDbUsers;

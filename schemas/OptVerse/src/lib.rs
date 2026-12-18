@@ -52,6 +52,8 @@ pub mod ListEvolveTaskMetas;
 pub mod ListEvolveTaskStats;
 #[cfg(feature = "ListModelAssets")]
 pub mod ListModelAssets;
+#[cfg(feature = "ListModelServices")]
+pub mod ListModelServices;
 #[cfg(feature = "ListModelServiceTasks")]
 pub mod ListModelServiceTasks;
 #[cfg(feature = "ListObject")]
@@ -60,8 +62,8 @@ pub mod ListObject;
 pub mod ListPermission;
 #[cfg(feature = "ListTask")]
 pub mod ListTask;
-#[cfg(feature = "PublishChat")]
-pub mod PublishChat;
+#[cfg(feature = "PublishChatModel")]
+pub mod PublishChatModel;
 #[cfg(feature = "PublishModel")]
 pub mod PublishModel;
 #[cfg(feature = "RevokePermission")]
@@ -74,12 +76,10 @@ pub mod ShowAlgorithm;
 pub mod ShowAlgorithmFile;
 #[cfg(feature = "ShowChat")]
 pub mod ShowChat;
-#[cfg(feature = "ShowModelAssetDetail")]
-pub mod ShowModelAssetDetail;
+#[cfg(feature = "ShowModelAsset")]
+pub mod ShowModelAsset;
 #[cfg(feature = "ShowModelServiceDetail")]
 pub mod ShowModelServiceDetail;
-#[cfg(feature = "ShowModelServiceList")]
-pub mod ShowModelServiceList;
 #[cfg(feature = "ShowModelServiceTask")]
 pub mod ShowModelServiceTask;
 #[cfg(feature = "ShowTask")]

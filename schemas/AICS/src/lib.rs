@@ -58,8 +58,6 @@ pub mod ListCapacityEvaluation;
 pub mod ListClusterCapacityEvaluation;
 #[cfg(feature = "ListClusters")]
 pub mod ListClusters;
-#[cfg(feature = "ListClusterStatistics")]
-pub mod ListClusterStatistics;
 #[cfg(feature = "ListFeatureConfigs")]
 pub mod ListFeatureConfigs;
 #[cfg(feature = "ListHyperGroupCapacityEvaluation")]

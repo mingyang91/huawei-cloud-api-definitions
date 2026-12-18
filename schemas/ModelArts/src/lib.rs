@@ -46,6 +46,8 @@ pub mod BatchMigratePoolNodes;
 pub mod BatchRebootPoolNodes;
 #[cfg(feature = "BatchResetPoolNodes")]
 pub mod BatchResetPoolNodes;
+#[cfg(feature = "BatchResizeEvaluatePoolNodes")]
+pub mod BatchResizeEvaluatePoolNodes;
 #[cfg(feature = "BatchResizePoolNodes")]
 pub mod BatchResizePoolNodes;
 #[cfg(feature = "BatchUnbindInferApiKeys")]
@@ -196,5 +198,3 @@ pub mod DeleteHyperCluster;
 pub mod DeleteHyperinstance;
 #[cfg(feature = "DeleteHyperinstanceGroup")]
 pub mod DeleteHyperinstanceGroup;
-#[cfg(feature = "DeleteHyperinstanceTags")]
-pub mod DeleteHyperinstanceTags;
