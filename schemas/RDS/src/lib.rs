@@ -52,6 +52,8 @@ pub mod ChangeTheDelayThreshold;
 pub mod CheckInstanceForUpgrade;
 #[cfg(feature = "CheckWeakpwd")]
 pub mod CheckWeakpwd;
+#[cfg(feature = "CloseAutoSqlLimiting")]
+pub mod CloseAutoSqlLimiting;
 #[cfg(feature = "CollectInstanceStatistic")]
 pub mod CollectInstanceStatistic;
 #[cfg(feature = "CollectPublicationMonitor")]
@@ -196,5 +198,3 @@ pub mod ListApiVersion;
 pub mod ListApiVersionNew;
 #[cfg(feature = "ListAuditlogs")]
 pub mod ListAuditlogs;
-#[cfg(feature = "ListAuthorizedDatabases")]
-pub mod ListAuthorizedDatabases;

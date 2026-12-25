@@ -8,6 +8,8 @@ pub mod BindEip;
 pub mod CancelMigration;
 #[cfg(feature = "ChangeDatabaseVersion")]
 pub mod ChangeDatabaseVersion;
+#[cfg(feature = "ChangeRelatedDns")]
+pub mod ChangeRelatedDns;
 #[cfg(feature = "ChangeStrategy")]
 pub mod ChangeStrategy;
 #[cfg(feature = "CheckDataNodeConnection")]
@@ -196,5 +198,3 @@ pub mod ShowLogicalProcesses;
 pub mod ShowMigrationLog;
 #[cfg(feature = "ShowNode")]
 pub mod ShowNode;
-#[cfg(feature = "ShowPhysicalProcesses")]
-pub mod ShowPhysicalProcesses;

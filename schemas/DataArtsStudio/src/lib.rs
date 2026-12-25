@@ -20,6 +20,8 @@ pub mod AuthorizeActionApiToInstance;
 pub mod AuthorizeApiToInstance;
 #[cfg(feature = "BatchApproveApply")]
 pub mod BatchApproveApply;
+#[cfg(feature = "BatchApproveApprovalOpenApi")]
+pub mod BatchApproveApprovalOpenApi;
 #[cfg(feature = "BatchApproveSecurityApplications")]
 pub mod BatchApproveSecurityApplications;
 #[cfg(feature = "BatchAssociateClassificationToEntities")]
@@ -56,6 +58,8 @@ pub mod BatchDeleteWorkspaces;
 pub mod BatchOffline;
 #[cfg(feature = "BatchPublish")]
 pub mod BatchPublish;
+#[cfg(feature = "BatchRejectApprovalOpenApi")]
+pub mod BatchRejectApprovalOpenApi;
 #[cfg(feature = "BatchRejectSecurityApplications")]
 pub mod BatchRejectSecurityApplications;
 #[cfg(feature = "BatchSyncMetadata")]
@@ -194,7 +198,3 @@ pub mod DeleteApp;
 pub mod DeleteApprover;
 #[cfg(feature = "DeleteAsset")]
 pub mod DeleteAsset;
-#[cfg(feature = "DeleteBizMetric")]
-pub mod DeleteBizMetric;
-#[cfg(feature = "DeleteCatalog")]
-pub mod DeleteCatalog;

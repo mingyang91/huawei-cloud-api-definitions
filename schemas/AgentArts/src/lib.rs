@@ -86,6 +86,8 @@ pub mod BatchUpdateOpsEvaluationTaskCustomLabelValues;
 pub mod CheckOpsEvaluationTaskName;
 #[cfg(feature = "CreateCoreAgent")]
 pub mod CreateCoreAgent;
+#[cfg(feature = "CreateCoreAgentProjectTask")]
+pub mod CreateCoreAgentProjectTask;
 #[cfg(feature = "CreateCoreBrowser")]
 pub mod CreateCoreBrowser;
 #[cfg(feature = "CreateCoreBrowserProfile")]
@@ -196,5 +198,3 @@ pub mod DeleteOpsEvaluationTaskCustomLabels;
 pub mod DeleteOpsEvaluationTaskCustomLabelValues;
 #[cfg(feature = "DeleteOpsEvaluator")]
 pub mod DeleteOpsEvaluator;
-#[cfg(feature = "DeleteOpsEvaluatorVersion")]
-pub mod DeleteOpsEvaluatorVersion;

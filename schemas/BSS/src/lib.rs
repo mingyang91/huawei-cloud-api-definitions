@@ -42,8 +42,6 @@ pub mod ListCouponQuotasRecords;
 pub mod ListCustomerAccountChangeRecords;
 #[cfg(feature = "ListCustomerBillsFeeRecords")]
 pub mod ListCustomerBillsFeeRecords;
-#[cfg(feature = "ListCustomerBillsMonthlyBreakDown")]
-pub mod ListCustomerBillsMonthlyBreakDown;
 #[cfg(feature = "ListCustomerCouponChangeRecords")]
 pub mod ListCustomerCouponChangeRecords;
 #[cfg(feature = "ListCustomerOnDemandResources")]
